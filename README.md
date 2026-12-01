@@ -1,6 +1,6 @@
 # RoboLab
 
-**RoboLab** é um sistema fictício para acompanhar uma frota de robôs domésticos, organizar rotinas de limpeza e visualizar informações de operação e manutenção.
+**RoboLab** é um sistema fictício para acompanhar uma frota de robôs, organizar rotinas e visualizar informações de operação e manutenção.
 
 ## Sobre o projeto
 
