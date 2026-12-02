@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gerencie sua frota de robôs, acompanhe tarefas e organize a limpeza da sua casa com o RoboLab.">
+  <title>RoboLab — Controle inteligente para sua casa</title>
+  <link rel="stylesheet" href="css/comum.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body class="pagina-inicial">
+  <header class="barra-superior">
+    <div class="conteudo-barra-superior">
+      <a href="index.html" class="marca">
+          <img src="public/logo.png" alt="Ícone do RoboLab">
+      </a>
+      <nav class="links-navegacao" aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="login.html">Entrar</a>
+        <a href="cadastro.html" class="ativo">Criar conta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteiner landing-conteiner">
+    <section class="landing-hero">
+      <div class="landing-copy">
+        <h1>Sua frota de robôs, sob controle.</h1>
+        <p>Acompanhe seus equipamentos, organize as tarefas e veja o que acontece em cada ambiente, tudo em um só lugar.</p>
+        <div class="landing-acoes">
+          <a href="login.html" class="botao-principal">Entrar na minha conta <span aria-hidden="true">→</span></a>
+          <a href="cadastro.html" class="botao-secundario">Criar uma conta</a>
+        </div>
+        <p class="landing-nota">Comece a organizar sua casa com o RoboLab.</p>
+      </div>
+
+      <div class="landing-ilustracao">
+        <div class="landing-cartao-status">
+          <span class="landing-ponto-status" aria-hidden="true"></span>
+          <span>Seus robôs, em sincronia</span>
+        </div>
+        <img src="public/Imagem · Casa S1.svg" alt="Ilustração de um robô aspirador">
+        <div class="landing-legenda-ilustracao">
+          <strong>Mais controle no dia a dia</strong>
+          <span>Frota · tarefas · manutenção</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-historico" aria-labelledby="titulo-historico">
+      <div class="landing-historico-copy">
+        <h2 id="titulo-historico">Às 15:00, Atlas voltou a fazer a diferença.</h2>
+        <p>Enquanto Orion terminava a cozinha e Luna recarregava na base, a frota completava mais uma rotina sem interrupções. Hoje, os ambientes chegaram limpos, as tarefas foram registradas e cada robô voltou ao seu próximo compromisso.</p>
+        <a href="cadastro.html" class="landing-historico-link">Começar minha própria rotina <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="landing-graficos" aria-label="Resumo ilustrativo da frota">
+        <article class="landing-grafico-bateria">
+          <div class="landing-grafico-cabecalho">
+            <span>Bateria média da frota</span>
+            <strong>76%</strong>
+          </div>
+          <div class="landing-anel-bateria" role="img" aria-label="Bateria média de 76 por cento">
+            <div>
+              <strong>76%</strong>
+              <span>pronta para agir</span>
+            </div>
+          </div>
+          <div class="landing-legenda-bateria">
+            <span><i class="ponto-verde"></i>6 disponíveis</span>
+            <span><i class="ponto-roxo"></i>2 em atividade</span>
+          </div>
+        </article>
+
+        <article class="landing-grafico-ambientes">
+          <div class="landing-grafico-cabecalho">
+            <span>Limpeza concluída hoje</span>
+            <strong>92%</strong>
+          </div>
+          <div class="landing-barras" aria-label="Progresso por ambiente">
+            <div class="landing-barra-item">
+              <div><span>Sala</span><strong>96%</strong></div>
+              <div class="landing-trilha"><span style="width:96%"></span></div>
+            </div>
+            <div class="landing-barra-item">
+              <div><span>Cozinha</span><strong>88%</strong></div>
+              <div class="landing-trilha"><span style="width:88%"></span></div>
+            </div>
+            <div class="landing-barra-item">
+              <div><span>Corredor</span><strong>93%</strong></div>
+              <div class="landing-trilha"><span style="width:93%"></span></div>
+            </div>
+            <div class="landing-barra-item">
+              <div><span>Piscina</span><strong>90%</strong></div>
+              <div class="landing-trilha"><span style="width:90%"></span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-recursos" id="recursos" aria-labelledby="titulo-recursos">
+      <div class="landing-titulo-recursos">
+        <span class="landing-selo">TUDO EM UM SÓ LUGAR</span>
+        <h2 id="titulo-recursos">Uma rotina mais fácil de acompanhar</h2>
+      </div>
+      <div class="landing-grade-recursos">
+        <article class="landing-recurso">
+          <span class="landing-icone-recurso" aria-hidden="true">01</span>
+          <h3>Acompanhe sua frota</h3>
+          <p>Consulte o estado, a bateria e a disponibilidade dos seus equipamentos.</p>
+        </article>
+        <article class="landing-recurso">
+          <span class="landing-icone-recurso" aria-hidden="true">02</span>
+          <h3>Organize as tarefas</h3>
+          <p>Veja as rotinas de limpeza e acompanhe o andamento de cada missão.</p>
+        </article>
+        <article class="landing-recurso">
+          <span class="landing-icone-recurso" aria-hidden="true">03</span>
+          <h3>Cuide dos equipamentos</h3>
+          <p>Acesse os detalhes e fique de olho em manutenções e cuidados preventivos.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape landing-rodape">
+    <span>RoboLab · Controle inteligente da sua frota</span>
+  </footer>
+</body>
+</html>
