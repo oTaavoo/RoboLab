@@ -36,10 +36,14 @@ O sistema apresenta uma interface composta por páginas conectadas, com suporte 
 ## Links
 
 - [Protótipo no Figma](https://www.figma.com/design/dRqJrYtNz4vGyysak3wHit/RoboLab?node-id=69-355&t=sRkXed2Pqpi2iSvo-1)
-- Vídeo no YouTube: *link a ser adicionado*
+- [Vídeo no YouTube](https://youtu.be/_A1t1NnIstE)
 
 ## Integrantes
 
 - Gustavo P. Costa
 - Marcos Assunção de Oliveira
 - João Miguel S. Mansano
+
+## IA's
+
+Usamos as IA's com a finalidade de gerar imagens e criar a nossa paleta de cores.
